@@ -1,3 +1,26 @@
 node_modules/
 www/
 .DS_Store
+Thumbs.db
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Android build outputs
+android/app/build/
+android/.gradle/
+android/local.properties
+
+# Secrets & Keys
+.env
+.env.*
+!.env.example
+*.keystore
+*.jks
+*.p12
+*.pfx
+*.pem
+*.key
+*.log
